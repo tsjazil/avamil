@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Awamil Study</title>
+<meta name="description" content="A structured study of al-Birgivī's al-ʿAwāmil with full iʿrāb of every example.">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="fonts/extra.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <button class="icon-btn only-mobile" id="menuBtn" aria-label="Open contents">☰</button>
+  <a href="#/" class="brand"><span class="brand-ar">عوامل البركوي</span><span class="brand-en">Awamil Study</span></a>
+  <button class="search-trigger" id="searchBtn" aria-label="Jump to an example">
+    <span>⌕</span><span class="st-text">Jump to example…</span><kbd>Ctrl K</kbd>
+  </button>
+  <div class="top-actions">
+    <div class="level" role="group" aria-label="Iʿrāb detail level" title="How much iʿrāb detail to show (B)">
+      <button class="lvl-btn" data-level="beginner" aria-pressed="true">Beginner</button><button class="lvl-btn" data-level="advanced" aria-pressed="false">Advanced</button>
+    </div>
+    <button class="pill-btn" id="practiceBtn" title="Practice mode: hide the iʿrāb until you tap (P)" aria-pressed="false"><span class="sw"></span><span class="lbl">Practice</span></button>
+    <button class="pill-btn" id="settingsBtn" title="Fonts & display">Aa<span class="lbl"> Fonts</span></button>
+    <button class="icon-btn" id="fontDown" title="Smaller Arabic">A−</button>
+    <button class="icon-btn" id="fontUp" title="Larger Arabic">A+</button>
+    <button class="icon-btn" id="themeBtn" title="Toggle dark mode">◐</button>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="scrim" id="scrim"></div>
+  <main class="main" id="main" tabindex="-1"></main>
+</div>
+
+<div class="settings" id="settings" hidden>
+  <div class="settings-box" role="dialog" aria-label="Fonts and display">
+    <div class="set-head"><b>Fonts &amp; display</b><button class="icon-btn" id="setClose" aria-label="Close">✕</button></div>
+    <label class="set-row"><span>Arabic text font <small>examples, matn, headwords</small></span><select id="fontAr"></select></label>
+    <label class="set-row"><span>Explanation font <small>iʿrāb text, tables, definitions</small></span><select id="fontAr2"></select></label>
+    <div class="set-row"><span>Arabic size</span><span class="size-ctl"><button class="icon-btn" id="sizeDown">A−</button><b id="sizeVal">100%</b><button class="icon-btn" id="sizeUp">A+</button></span></div>
+    <label class="set-row"><span>Iʿrāb detail <small>Beginner: case and sign only · Advanced: everything</small></span><select id="levelSel"><option value="beginner">Beginner</option><option value="advanced">Advanced</option></select></label>
+    <label class="set-row"><span>Show role labels under words <small>اسم إنّ، خبر، فاعل …</small></span><input type="checkbox" id="rolesChk"></label>
+    <div class="set-preview">
+      <div class="pv-ar" id="pvAr">إِنَّ اللهَ تَعَالَى عَالِمٌ كُلَّ شَيْءٍ</div>
+      <div class="pv-ar2" id="pvAr2">إِنَّ: حرفُ توكيدٍ ونصبٍ مبنيٌّ على الفتح لا محلَّ له من الإعراب.</div>
+    </div>
+    <button class="btn" id="setReset">Reset to defaults</button>
+  </div>
+</div>
+
+<div class="palette" id="palette" hidden>
+  <div class="palette-box" role="dialog" aria-label="Jump to example">
+    <input id="palInput" type="text" autocomplete="off" placeholder="Type a number (e.g. 42), an Arabic word (حتى), or English…">
+    <div class="pal-results" id="palResults"></div>
+    <div class="pal-foot"><span>↑↓ choose</span><span>Enter open</span><span>Esc close</span></div>
+  </div>
+</div>
+
+<script src="js/core.js"></script>
+<script src="js/data-b1.js"></script>
+<script src="js/data-b2.js"></script>
+<script src="js/data-b3.js"></script>
+<script src="js/roles.js"></script>
+<script src="js/levels.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
